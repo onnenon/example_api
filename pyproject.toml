@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = ["pytest>=9.1.1", "pytest-cov>=6.0.0", "ruff>=0.17.2", "ty>=0.0.92"]
+dev = ["pytest>=9.2.0", "pytest-cov>=6.0.0", "ruff>=0.17.8", "ty>=1.5.0"]
 
 [tool.ruff.lint]
 extend-select = ["E", "F", "I", "C", "B", "W"]
